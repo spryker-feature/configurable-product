@@ -12,7 +12,7 @@ composer require spryker-feature/configurable-product
 
 ## Optional modules
 - [Shop.ProductConfigurationCartWidgetExtension ^1.0.0](https://github.com/spryker-shop/product-configuration-cart-widget-extension) (Extension)
-- [ProductConfigurationExtension ^1.0.0](https://github.com/spryker/product-configuration-extension) (Extension)
+- [ProductConfigurationExtension ^1.1.0](https://github.com/spryker/product-configuration-extension) (Extension)
 - [ProductConfigurationShoppingList ^1.3.0](https://github.com/spryker/product-configuration-shopping-list) (Connector)
 - [ProductConfigurationShoppingListsRestApi ^1.3.0](https://github.com/spryker/product-configuration-shopping-lists-rest-api) (Legacy Glue)
 - [ProductConfigurationShoppingListsRestApiExtension ^1.0.0](https://github.com/spryker/product-configuration-shopping-lists-rest-api-extension) (Extension)
